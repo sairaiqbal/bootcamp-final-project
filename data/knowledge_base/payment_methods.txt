@@ -1,0 +1,27 @@
+PAYMENT METHODS
+
+Accepted Payment Methods:
+- Credit Cards: Visa, Mastercard, American Express, Discover
+- Debit Cards: All major debit cards
+- PayPal
+- Apple Pay
+- Google Pay
+- Shop Pay
+- Afterpay (buy now, pay later)
+
+Payment Security:
+- All transactions encrypted with SSL technology
+- We never store complete credit card information
+- PCI DSS compliant payment processing
+
+Payment Issues:
+- Payment declined? Check card details and available balance
+- Billing address must match card on file
+- Contact your bank if issues persist
+
+Afterpay (Installment Payments):
+- Available for purchases $35-$1000
+- Split into 4 interest-free payments
+- First payment due at checkout
+- No credit check required
+- Must be 18+ with valid debit or credit card

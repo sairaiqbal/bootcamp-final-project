@@ -1,0 +1,29 @@
+# API Keys & Secrets
+.env
+
+# Python Environment
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+chatbot-env/
+.venv/
+build/
+dist/
+
+# Logs & History
+logs/
+*.log
+
+# Data & Vector Store (Optional)
+# Uncomment the next line if you want users to build their own index
+data/vectorstore/
+
+# OS Specific
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
